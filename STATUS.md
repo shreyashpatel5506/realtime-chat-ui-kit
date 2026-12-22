@@ -6,4 +6,4 @@ PulseTalk is actively maintained as a real-time chat application.
 - Security: JWT, Cloudinary
 - Focus: Stability, performance, and UX
 
-Last reviewed: Wed Dec 16 00:05:44 UTC 2026
+Last reviewed: Tue Dec 22 11:07:55 UTC 2026
